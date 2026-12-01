@@ -1,3 +1,5 @@
+/* Rupali | Social Media Marketer portfolio styles */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Caveat:wght@600&display=swap');
 :root{--red:#d90000;--red-d:#a80000;--ink:#111216;--mute:#4a4d55;--line:#e8eaef;--soft:#f6f7fa;--pink:#fdeaea}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
